@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+runs/
+logs/
+checkpoints/
+data/
+datasets/
+*.pt
+*.pth
+*.npz
+configs/datasets.local.json
